@@ -1,16 +1,33 @@
-## Hi there 👋
+## Hi, I'm Mehdi 👋
 
-<!--
-**taclab/taclab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full stack developer passionate about digital humanities, creating tools that bring data and archives to life.
 
-Here are some ideas to get you started:
+### 🔭 Currently
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**R&D Engineer** at [INA](https://www.ina.fr) - Legal Deposit of the Web  
+Developing web applications for accessing and analyzing French web archives
+
+### 💼 Experience
+
+- **Digital Project Manager** - Labex Arts-H2H (2014-2019)  
+  Designed digital tools for research in arts and humanities
+- **Developer/Designer** - CiTu-Paragraphe Lab, Paris 8 (2011-2013)  
+  Environmental collaborative platforms and data visualization
+
+### 🛠️ Tech Stack
+
+JavaScript • TypeScript • Vue.js • Node.js • D3.js
+
+### 🌟 Featured Projects
+
+- **[Prévu](https://github.com/taclab/prevu)** - University library data visualization
+- **[TimeTravelBrowsers](https://github.com/taclab/TimeTravelBrowsers)** - Vintage browsers with Flash support in Docker
+- **[Music Box](https://github.com/taclab/Music-Box)** - NFC-based interactive music player for kids
+
+### 🎯 Focus
+
+Web archives • Digital preservation • Research tools • Data visualization
+
+---
+
+💬 [mehdi.site](https://mehdi.site)
